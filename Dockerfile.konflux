@@ -1,5 +1,5 @@
 # AIPCC cpu-el9.8:3.6.0 application image, not the corresponding -source artifact.
-FROM quay.io/aipcc/base-images/cpu-el9.8:3.6.0@sha256:b42ea43cf2b44fd5d7c662067ccff0a831eeca22f949300590d79dd12b2cf110
+FROM quay.io/aipcc/base-images/cpu-el9.8:3.6.0@sha256:67ed25222224ea13d472af41669259587677af8462a4786c903be73362f477c7
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 USER 0
